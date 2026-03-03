@@ -1,13 +1,5 @@
 # FlightDelayAI - System Predykcji Opóźnień Lotów
 
-Projekt zespołowy SI DG - Akademia WSB
-
-## Zespół
-
-- **Oskar Dybaś** - EDA, preprocessing, feature engineering
-- **Jakub Duma** - Implementacja modeli, tuning, walidacja
-- **Mateusz Gajda** - Ewaluacja, metryki, wizualizacje, raport
-
 ## Opis Projektu
 
 System sztucznej inteligencji przewidujący opóźnienia lotów (>15 min) na podstawie danych historycznych z USA.
@@ -65,9 +57,7 @@ python src/features/build_features.py
 ```
 
 ### 5. Trening / Ewaluacja Modeli
-
-Skrypty modelowania są realizowane przez pozostałych członków zespołu (zgodnie z podziałem ról)
-i nie są jeszcze częścią tego repozytorium.
+TODO
 
 ## Artefakty po Feature Engineering
 
@@ -123,7 +113,3 @@ FlightDelayAI/
 - F1-Score
 - Confusion Matrix
 - ROC-AUC
-
-## Licencja
-
-Projekt akademicki - Akademia WSB 2026
