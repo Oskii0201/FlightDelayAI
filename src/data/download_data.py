@@ -38,7 +38,7 @@ def check_kaggle_config() -> bool:
 
 def download_dataset(data_dir: Path) -> bool:
     """Download dataset ZIP via Kaggle CLI."""
-    cmd = ["C:\\Users\\Dzimi\\Downloads\\FlightDelayAI-main\\FlightDelayAI-main\\venv\\Scripts\\kaggle.exe", "datasets", "download", "-d", DATASET, "-p", str(data_dir)]
+    cmd = ["kaggle", "datasets", "download", "-d", DATASET, "-p", str(data_dir)]
 
     try:
         result = subprocess.run(cmd, capture_output=True, text=True, check=True)

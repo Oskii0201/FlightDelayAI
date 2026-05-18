@@ -57,7 +57,28 @@ python src/features/build_features.py
 ```
 
 ### 5. Trening / Ewaluacja Modeli
-TODO
+
+#### Modele Bazowe
+```bash
+python src/models/train_models.py
+```
+#### Dostrojony Model Random Forest
+```bash
+python src/models/tune_models_gridsearch_RandomForest.py
+```
+#### Ewaluacja Modeli
+```bash
+python src/models/evaluate_models_after_tune.py
+```
+
+### 6. Wizualizacja
+```bash
+python src/visualization/visualize_results.py
+```
+```bash
+python -m streamlit run FlightDelayAI\src\visualization\app.py
+```
+
 
 ## Artefakty po Feature Engineering
 
